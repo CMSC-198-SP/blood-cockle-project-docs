@@ -1,4 +1,4 @@
-# CMSC 198 Leptospirosis project
+# CMSC 198 Blood Cockle project
 
 Build `main.tex` from this folder using pdfLaTeX, BibTeX, pdfLaTeX, pdfLaTeX (or `latexmk -pdf main.tex`).
 
